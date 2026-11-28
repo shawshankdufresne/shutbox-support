@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a Shutbox game</title>
+<meta property="og:title" content="Join my Shutbox game">
+<meta property="og:description" content="Play Shut the Box with me, one turn at a time.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Join a Shutbox game</h1>
+<p class="lead">A friend invited you to play Shut the Box, one turn at a time.</p>
+
+<div class="card">
+<p><a id="open" class="button" href="shutbox://join">Open in Shutbox</a></p>
+<p>Invite code: <strong id="code">—</strong></p>
+<p>If the button doesn't open the app, open Shutbox, tap <strong>Play online</strong>, enter the code and tap <strong>Join</strong>.</p>
+</div>
+
+<h2>Don't have Shutbox yet?</h2>
+<p><a href="https://apps.apple.com/app/id6831001627">Get Shutbox on the App Store</a> (iPhone, iPad and Mac), then come back and tap Open in Shutbox. You'll need to be signed in to Game Center (Settings &gt; Game Center).</p>
+
+<nav><a href="index.html">Support</a> · <a href="privacy.html">Privacy Policy</a></nav>
+</main>
+<script>
+  // The code stays on this page; nothing is sent anywhere.
+  var c = (new URLSearchParams(location.search).get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6);
+  if (c) {
+    document.getElementById("code").textContent = c;
+    document.getElementById("open").href = "shutbox://join/" + c;
+  }
+</script>
+</body>
+</html>

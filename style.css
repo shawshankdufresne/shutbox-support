@@ -9,3 +9,4 @@ p, li { color: var(--text); }
 a { color: var(--brass); }
 .card { background: var(--card); border: 1px solid #4a3328; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
 nav { margin-top: 40px; color: var(--muted); font-size: 15px; }
+a.button { display: inline-block; background: var(--brass); color: var(--bg); font-weight: 700; text-decoration: none; padding: 12px 22px; border-radius: 10px; font-size: 1.1rem; }
